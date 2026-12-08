@@ -1,0 +1,28 @@
+.enlace {
+    color: navy;
+    font-weight: bold;
+}
+
+.enlace:hover {
+    color: darkgreen;
+}
+body {
+    background-color: lightblue;
+    font-family: arial;
+}
+#titulo {
+    background-color: white;
+    padding: 20px;
+    margin: 20px;
+    border-radius:10px;
+}
+.aviso h2{
+    color: darkgreen;
+}
+.aviso p{
+    color: black;
+}
+.aviso img{
+    width: 250px;
+    height: auto;
+}
